@@ -1,0 +1,22 @@
+DHL primarily generates revenue through fees for logistics and transportation services, encompassing express delivery,freight,warehousing and supply chain management. These fess are based on various factors like service type,distance, weight and customer specific requirements. Additionally DHL benefits from long term contracts and relationships with corporate clients ensuring steady revenue stream. DHL supply chain utilizes Oracle Cloud to modernize and streamline various business processes. They leverage Oracle Fusion Cloud ERP for financial management.Oracle Fusion Cloud HCM for HR processes and Oracle Transportation Management (OTM) for enhanced logistics. These integration allow DHL to centralize operations,improve employee experience and optimize supply chain execution.
+
+Financial Management :
+DHL supply chain uses Oracle Cloud ERP to harmonize financial workflows,accelerate decision making and reduce operational costs.
+
+Human Capital Management :
+Oracle Fusion Cloud HCM enables DHL to centralize HR process,improve employee experience and manage global workforce effectively.
+
+Transportation Management :
+Oracle Transportation Management help DHL optimize transportation process, reduce delays and accelerate fulfillment.
+
+DHL Supply Chain Ships Key Business Process to Oracle Fusion Cloud Applications suite.
+
+
+1. Blocked Canals
+2. Port Congestion.
+3. Truck Driver Shortage.
+4.Bridge Collapse and geopolitical conflicts have made logistics industry front p. At same time business and consumers have ever decreasing tolerance for delayed shipments. In this challenging environment its never. DHL supply chain needs to simplify and optimize its core business process as it scaled.
+
+
+
+
